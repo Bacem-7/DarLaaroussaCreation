@@ -16,8 +16,8 @@ const PROFILE = {
   photo:     "logo.jpg",   // fichier image à côté de index.html
 
   /* ===== CONTACT ===== */
-  telephone: "+21600000000",            // à remplacer
-  whatsapp:  "21600000000",             // à remplacer (chiffres seulement, sans + ni espaces)
+  telephone: "+21696361256",            // à remplacer
+  whatsapp:  "21696361256",             // à remplacer (chiffres seulement, sans + ni espaces)
   message:   "Bonjour, je voudrais plus d'informations sur vos créations.",
 
   /* ===== RÉSEAUX SOCIAUX ===== */
