@@ -1,0 +1,56 @@
+═══════════════════════════════════════════════════════════════
+    DAR LAAROUSSA — Carte de visite digitale
+═══════════════════════════════════════════════════════════════
+
+📁 STRUCTURE DES FICHIERS
+───────────────────────────────────────────────────────────────
+
+  index.html        → le modèle (NE PAS MODIFIER)
+  profile.js        → la configuration (ICI que vous modifiez)
+  logo.jpg          → logo / photo de profil (à ajouter)
+  photos/           → dossier des photos
+     ├── creation-1.jpg, creation-2.jpg...   (robes, caftans)
+     └── maison-1.jpg, maison-2.jpg...       (boutique, logo, façade)
+
+
+✏️  COMMENT MODIFIER
+───────────────────────────────────────────────────────────────
+
+1. Ouvrir profile.js avec un éditeur (VS Code, Bloc-notes, etc.)
+2. Remplacer les valeurs (nom, téléphone, adresse, réseaux...)
+3. Ajouter vos photos dans le dossier photos/
+4. Enregistrer
+
+C'EST TOUT. Le fichier index.html lit automatiquement profile.js.
+
+
+📸 AJOUTER UNE PHOTO
+───────────────────────────────────────────────────────────────
+
+Pour "Nos créations" :
+   • Placer la photo dans photos/ avec le nom creation-7.jpg
+   • Ouvrir profile.js
+   • Dans la liste "creations", ajouter la ligne :
+        "photos/creation-7.jpg",
+
+Pour "Notre maison" :
+   • Même principe mais avec maison-5.jpg
+   • Ajouter dans la liste "maison"
+
+
+🌐 PUBLIER SUR GITHUB PAGES
+───────────────────────────────────────────────────────────────
+
+1. Créer un repo GitHub (ex: dar-laaroussa)
+2. Uploader TOUS les fichiers (index.html, profile.js, logo.jpg, photos/)
+3. Settings → Pages → Branch: main → Save
+4. Attendre 1-2 minutes
+5. L'adresse sera : https://votre-nom.github.io/dar-laaroussa/
+
+
+💡 ASTUCE
+───────────────────────────────────────────────────────────────
+
+Si un champ est vide ("") ou absent, le bouton correspondant
+disparaîtra automatiquement de la carte. Exemple :
+   tiktok: ""     → pas de bouton TikTok affiché
