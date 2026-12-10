@@ -1,35 +1,68 @@
 /* ============================================================
    ✏️  MODIFIER UNIQUEMENT CE FICHIER
-   Changez les valeurs ci-dessous pour personnaliser votre carte.
-   Valeur vide ("") = le bouton disparaît automatiquement.
+   ============================================================
+   • Pour un texte en 3 langues, utilisez l'objet : { fr:"", en:"", ar:"" }
+   • Pour un texte simple (nom, numéro, lien), laissez une chaîne.
+   • Valeur vide ("") = le bouton/section disparaît.
    ============================================================ */
 
 const PROFILE = {
 
-  /* ===== INFOS DE BASE ===== */
-  nom:       "Création Dar Laaroussa",
-  accroche:  "L'élégance de votre grand jour",
-  metier:    "Création & mode · Mariage",
-  bio:       "Des créations raffinées pour sublimer vos plus beaux moments. Contactez-nous pour une commande ou un rendez-vous.",
+  /* ===== LANGUE & THÈME PAR DÉFAUT ===== */
+  defaultLang:  "fr",      // "fr" | "en" | "ar"
+  defaultTheme: "dark",    // "dark" | "light"
+
+  /* ===== IDENTITÉ ===== */
+  nom: "Création Dar Laaroussa",
+
+  accroche: {
+    fr: "L'élégance de votre grand jour",
+    en: "The elegance of your big day",
+    ar: "أناقة يومك الكبير"
+  },
+
+  metier: {
+    fr: "Création & mode · Mariage",
+    en: "Fashion design · Wedding",
+    ar: "تصميم و موضة · أعراس"
+  },
+
+  bio: {
+    fr: "Des créations raffinées pour sublimer vos plus beaux moments. Contactez-nous pour une commande ou un rendez-vous.",
+    en: "Refined creations to sublimate your most beautiful moments. Contact us for an order or an appointment.",
+    ar: "تصاميم راقية لتجميل أجمل لحظاتك. تواصل معنا لطلبية أو موعد."
+  },
 
   /* ===== PHOTO DE PROFIL ===== */
-  photo:     "logo.jpg",   // fichier image à côté de index.html
+  photo: "logo.jpg",
 
   /* ===== CONTACT ===== */
-  telephone: "+21696361256",            // à remplacer
-  whatsapp:  "21696361256",             // à remplacer (chiffres seulement, sans + ni espaces)
-  message:   "Bonjour, je voudrais plus d'informations sur vos créations.",
+  telephone: "+21696361256",
+  whatsapp:  "21696361256",       // chiffres seulement, sans + ni espaces
+  message: {
+    fr: "Bonjour, je voudrais plus d'informations sur vos créations.",
+    en: "Hello, I'd like more information about your creations.",
+    ar: "السلام، نحب نعرف اكثر على تصاميمكم."
+  },
 
   /* ===== RÉSEAUX SOCIAUX ===== */
   instagram: "https://instagram.com/creation_dar_laaroussa",
-  facebook:  "https://www.facebook.com/",     // mettre le lien de votre page
-  tiktok:    "https://www.tiktok.com/",       // mettre le lien de votre compte
+  facebook:  "https://www.facebook.com/",
+  tiktok:    "https://www.tiktok.com/",
 
   /* ===== ADRESSE & HORAIRES ===== */
-  adresse:   "Djerba, Tunisie",               // adresse complète pour Google Maps
-  horaires:  "Lun – Sam · 9h – 18h",
+  adresse: {
+    fr: "Djerba, Tunisie",
+    en: "Djerba, Tunisia",
+    ar: "جربة، تونس"
+  },
+  horaires: {
+    fr: "Lun – Sam · 9h – 18h",
+    en: "Mon – Sat · 9am – 6pm",
+    ar: "الإثنين – السبت · 9ص – 6م"
+  },
 
-  /* ===== GALERIE : LES ROBES / CAFTANS ===== */
+  /* ===== GALERIE : ROBES / CAFTANS ===== */
   creations: [
     "photos/creation-1.jpg",
     "photos/creation-2.jpg",
@@ -39,7 +72,7 @@ const PROFILE = {
     "photos/creation-6.jpg"
   ],
 
-  /* ===== GALERIE : LA BOUTIQUE (logo, façade, intérieur) ===== */
+  /* ===== GALERIE : BOUTIQUE (logo, façade, intérieur) ===== */
   maison: [
     "photos/maison-1.jpg",
     "photos/maison-2.jpg",
