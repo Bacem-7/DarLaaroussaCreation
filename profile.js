@@ -47,8 +47,8 @@ const PROFILE = {
 
   /* ===== RÉSEAUX SOCIAUX ===== */
   instagram: "https://instagram.com/creation_dar_laaroussa",
-  facebook:  "https://www.facebook.com/",
-  tiktok:    "https://www.tiktok.com/",
+  facebook:  "https://www.facebook.com/share/1AGS6kbTuS/",
+  tiktok:    "https://www.tiktok.com/@boutique.el.yassm?_r=1&_t=ZS-9C8nSITEvps",
 
   /* ===== ADRESSE & HORAIRES ===== */
   adresse: {
